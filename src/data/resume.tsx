@@ -51,10 +51,10 @@ export const DATA = {
         icon: Icons.linkedin,
         navbar: true,
       },
-      X: {
+      Telegram: {
         name: "Telegram",
         url: "https://t.me/BEBdysh",
-        icon: Icons.x,
+        icon: Icons.telegram,
         navbar: true,
       },
       email: {
@@ -78,6 +78,18 @@ export const DATA = {
       end: "Present",
       description:
         "Built and launched Nomady.live, an AI-powered travel planner with smart itinerary generation, flight/hotel search, and multi-agent architecture using FastAPI, LangChain, and Next.js. Reached 1,000+ users.",
+    },
+    {
+      company: "Master Education",
+      href: "#",
+      badges: ["Full-Stack Developer"],
+      location: "Remote",
+      title: "Full-Stack Developer",
+      logoUrl: "/master.edu.jpg",
+      start: "Jan 2025",
+      end: "Present",
+      description:
+        "Developing full-stack applications and web solutions using modern technologies and frameworks.",
     },
     {
       company: "National Statistics Bureau, Kazakhstan",
@@ -158,7 +170,7 @@ export const DATA = {
       ],
       links: [
         {
-          title: "GitHub",
+          type: "GitHub",
           href: "https://github.com/bebdyshev/flood-prediction",
           icon: <Icons.github className="size-3" />,
         },
@@ -183,7 +195,7 @@ export const DATA = {
       ],
       links: [
         {
-          title: "GitHub",
+          type: "GitHub",
           href: "https://github.com/bebdyshev/fire-prediction",
           icon: <Icons.github className="size-3" />,
         },
@@ -209,7 +221,7 @@ export const DATA = {
       ],
       links: [
         {
-          title: "GitHub",
+          type: "GitHub",
           href: "https://github.com/bebdyshev/ai-telemedicine",
           icon: <Icons.github className="size-3" />,
         },
@@ -235,7 +247,7 @@ export const DATA = {
       ],
       links: [
         {
-          title: "GitHub",
+          type: "GitHub",
           href: "https://github.com/bebdyshev/hr-ai",
           icon: <Icons.github className="size-3" />,
         },
@@ -259,7 +271,7 @@ export const DATA = {
       ],
       links: [
         {
-          title: "GitHub",
+          type: "GitHub",
           href: "https://github.com/bebdyshev/library-app",
           icon: <Icons.github className="size-3" />,
         },
@@ -282,7 +294,7 @@ export const DATA = {
       ],
       links: [
         {
-          title: "GitHub",
+          type: "GitHub",
           href: "https://github.com/bebdyshev/vulnerability-scanner",
           icon: <Icons.github className="size-3" />,
         },
