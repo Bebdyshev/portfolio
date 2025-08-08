@@ -2,7 +2,7 @@ import { Icons } from "@/components/icons";
 import { HomeIcon, NotebookIcon } from "lucide-react";
 
 export const DATA = {
-  name: "Berdyshev Kerey",
+  name: "Kerey",
   initials: "BK",
   url: "https://bebdyshev.github.io",
   location: "Aktobe, Kazakhstan",
